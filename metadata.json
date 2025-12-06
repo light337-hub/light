@@ -1,0 +1,7 @@
+{
+  "name": " AI IMAGES PREDICT",
+  "description": "A time-travel photo booth that transports you to historical eras using Gemini 2.5 Flash Image. Snap a selfie, pick an era, and watch history rewrite itself.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
